@@ -131,8 +131,10 @@ async function copyShortLink() {
   <div class="w-full min-h-screen flex items-center justify-center p-4">
     <div class="card w-xl bg-base-100 card-md shadow-sm">
       <div class="card-body">
-        <h2 class="card-title">订阅转换</h2>
-        <p>本网站为无状态 Serverless 部署, 不会保存任何数据</p>
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="card-title">订阅转换</h2>
+          <span class="text-xs text-base-content/55">本网站为无状态 Serverless 部署, 不会保存任何数据</span>
+        </div>
 
         <div class="divider my-0"></div>
 
